@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Row — Spot the Difference</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header id="hud">
+    <div id="brand">
+      <div id="title">LANTERN ROW</div>
+      <div id="subtitle">spot the difference</div>
+    </div>
+    <div id="sceneBox">
+      <div id="sceneName">Scene 1 · Lantern Row</div>
+      <div id="sceneDots"></div>
+    </div>
+    <div id="leftBox">
+      <div id="leftCount">7</div>
+      <div id="leftLabel">LEFT TO FIND</div>
+    </div>
+    <div id="timerBox">
+      <div id="timerText">1:40</div>
+      <div id="timerTrack"><div id="timerFill"></div></div>
+      <div id="timerLabel">TIME</div>
+    </div>
+    <div id="scoreBox">
+      <div id="scoreText">0</div>
+      <div id="streakText">streak ×1</div>
+    </div>
+    <nav id="buttons">
+      <button id="btnHint" type="button">Hint <span class="key">H</span></button>
+      <button id="btnPause" type="button">Pause <span class="key">P</span></button>
+      <button id="btnRestart" type="button">Restart <span class="key">R</span></button>
+      <button id="btnMute" type="button">Sound <span class="key">M</span></button>
+      <button id="btnDaily" type="button">Daily</button>
+    </nav>
+  </header>
+  <main id="stage">
+    <canvas id="board" width="1280" height="612"></canvas>
+    <div id="overlay" class="hidden">
+      <div id="overlayCard">
+        <div id="overlayTitle">Paused</div>
+        <div id="overlayBody"></div>
+        <div id="overlayStars"></div>
+        <button id="overlayBtn" type="button">Resume</button>
+      </div>
+    </div>
+  </main>
+  <footer id="foot">
+    <div id="foundTray"></div>
+    <div id="message">Click a difference on either picture. Hover to use the twin magnifier.</div>
+    <div id="help">Mouse: hunt &amp; lens · Arrows + Enter: keyboard hunt · H hint · P pause</div>
+  </footer>
+</div>
+<script src="js/paint-kit.js"></script>
+<script src="js/scenes-market.js"></script>
+<script src="js/scenes-atelier.js"></script>
+<script src="js/scenes-fair.js"></script>
+<script src="js/differences.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/hud.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
